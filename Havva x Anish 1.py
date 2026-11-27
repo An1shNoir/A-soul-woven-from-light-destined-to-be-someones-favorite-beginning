@@ -117,7 +117,7 @@ else:
     # Special message for Havva
     if user == "havva":
         st.markdown(
-            '<div class="special-note">Special message: Havva, Havva iyi ki varsın! Sen seviyorum! ❤️</div>',
+            '<div class="special-note">Special message: Havva, iyi ki varsın! Sen seviyorum! ❤️</div>',
             unsafe_allow_html=True,
         )
 
