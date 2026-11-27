@@ -1,2 +1,2 @@
-# soft as a whisper, unforgettable as first love
+# soft as a whisper, unforgettable first love
 #WIFEDAT
